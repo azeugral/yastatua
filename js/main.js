@@ -20,7 +20,7 @@
     grade.innerHTML = '';
     lista.slice(0, limite).forEach(function (o, i) {
       var b = d.createElement('button'); b.className = 'item'; b.type = 'button'; b.setAttribute('aria-label', o.t);
-      b.innerHTML = '<img src="img/obras/' + o.n + '.webp" alt="' + o.t + '" width="720" height="900" draggable="false">';
+      b.innerHTML = '<span class="i-in"><img src="img/obras/' + o.n + '.webp" alt="' + o.t + '" width="720" height="900" draggable="false"></span>';
       b.addEventListener('click', function () { abre(i); });
       grade.appendChild(b); io.observe(b);
     });
