@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>yastatua · Yasmin, tatuadora em Florianópolis</title>
+<meta name="description" content="Yasmin, tatuadora em Florianópolis-SC. Arte autoral: personagens, floral em freehand, gótico e ornamental. Onde a criatividade ganha forma.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1d1226">
+<meta property="og:title" content="yastatua · Yasmin, tatuadora em Florianópolis">
+<meta property="og:description" content="Onde a criatividade ganha forma. Arte autoral: personagens, floral em freehand, gótico e ornamental.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/pixelify-sans-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/silkscreen-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero/h1.webp" imagesrcset="img/hero/h1-540.webp 540w, img/hero/h1.webp 1080w" imagesizes="(max-width:760px) 80vw, 44vh">
+<link rel="stylesheet" href="css/fonts.css?v=1">
+<link rel="stylesheet" href="css/site.css?v=1">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="marca" href="#topo" aria-label="yastatua, início">Y&lt;3</a>
+  <nav class="links" id="links" aria-label="Seções">
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#disponiveis">Disponíveis</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#estudio">Estúdio</a>
+    <a class="bt bt-cor bt-nav" href="#marcar">Pedir orçamento</a>
+  </nav>
+  <button class="menu-bt" id="menuBt" aria-expanded="false" aria-controls="links">Menu</button>
+</header>
+
+<main>
+<section class="hero" id="topo">
+  <div class="h-cont">
+    <h1 class="h-nome" aria-label="yastatua, tatuadora"><span class="h-px">yastatua</span><span class="h-sc">tatuadora</span></h1>
+    <div class="folha" id="folha">
+      <div class="f-in">
+        <video class="f-video" id="fVideo" muted playsinline loop preload="auto" poster="img/hero/poster.webp" aria-hidden="true" hidden></video>
+        <canvas class="f-gl" id="fGl" aria-hidden="true"></canvas>
+        <div class="f-est" id="fEst"><img src="img/hero/h1.webp" srcset="img/hero/h1-540.webp 540w, img/hero/h1.webp 1080w" sizes="(max-width:760px) 80vw, 44vh" alt="Peônia feita em freehand na coxa, tatuagem da Yasmin" width="1080" height="1350"></div>
+      </div>
+    </div>
+    <p class="f-cap" id="fCap" aria-live="polite">✶ peônia em freehand ✶</p>
+    <p class="h-mote"><span>Onde a criatividade ganha forma</span> <span class="h-cid">· Florianópolis</span></p>
+    <div class="bts h-bts"><a class="bt bt-cor" href="#marcar">Pedir orçamento</a><a class="bt bt-linha" href="#trabalhos">Ver trabalhos</a></div>
+  </div>
+</section>
+
+<section class="sec" id="trabalhos">
+  <div class="cab rev">
+    <h2>Trabalhos</h2>
+    <p class="lead">Cada arte é desenhada do zero para quem vai usar. Do fofo ao dark, às vezes os dois na mesma peça.</p>
+  </div>
+  <div class="filtros rev" role="tablist" aria-label="Filtrar por estilo">
+    <button class="on" data-f="todos">Todos</button>
+    <button data-f="pe">Personagens</button>
+    <button data-f="fl">Floral e freehand</button>
+    <button data-f="or">Gótico e ornamental</button>
+    <button data-f="bm">Bichos e mitologia</button>
+    <button data-f="lt">Lettering e fine line</button>
+  </div>
+  <div class="grade" id="grade"></div>
+  <div class="bts"><button class="bt bt-linha" id="verMais">Ver mais</button></div>
+</section>
+
+<section class="sec" id="processo">
+  <div class="cab rev">
+    <h2>Do desenho à pele</h2>
+    <p class="lead">Freehand é desenhar direto no corpo, com caneta, para a arte seguir o movimento de quem vai usar. Quando o projeto pede, entra o estêncil.</p>
+  </div>
+  <div class="pares">
+    <figure class="par rev"><div class="p-dup"><div><img src="img/par/1-d.webp" alt="Peônia desenhada com caneta direto na coxa" width="720" height="900"><span>Freehand</span></div><div><img src="img/par/1-p.webp" alt="Peônia tatuada na coxa" width="720" height="900"><span>Na pele</span></div></div><figcaption>Peônia na coxa</figcaption></figure>
+    <figure class="par rev"><div class="p-dup"><div><img src="img/par/2-d.webp" alt="Estêncil do vitral gótico" width="720" height="900"><span>Estêncil</span></div><div><img src="img/par/2-p.webp" alt="Vitral gótico tatuado no braço" width="720" height="900"><span>Na pele</span></div></div><figcaption>Vitral gótico</figcaption></figure>
+    <figure class="par rev"><div class="p-dup"><div><img src="img/par/3-d.webp" alt="Ornamental desenhado na canela" width="720" height="900"><span>Desenho</span></div><div><img src="img/par/3-p.webp" alt="Ornamental tatuado na canela" width="720" height="900"><span>Na pele</span></div></div><figcaption>Ornamental na canela</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="disponiveis">
+  <div class="cab rev">
+    <h2>Artes disponíveis</h2>
+    <p class="lead">Desenhos meus esperando a pele certa. Cada um é tatuado uma vez só.</p>
+  </div>
+  <div class="flash">
+    <article class="fl rev"><div class="card"><img src="img/flash/1.webp" alt="Arte disponível: garça com ornamento" width="720" height="900"></div><h3>Garça ornamental</h3><p>a partir de 25 cm · R$ 800</p><button class="bt bt-linha" data-quero="Garça ornamental">Quero esta</button></article>
+    <article class="fl rev"><div class="card"><img src="img/flash/2.webp" alt="Arte disponível: darumas colorido e preto e cinza" width="720" height="900"></div><h3>Daruma</h3><p>a partir de 10 cm · R$ 200 em preto, R$ 350 colorido</p><button class="bt bt-linha" data-quero="Daruma">Quero esta</button></article>
+    <article class="fl rev"><div class="card"><img src="img/flash/3.webp" alt="Arte disponível: duas máscaras com cordão" width="720" height="900"></div><h3>Máscaras</h3><p>a partir de 15 cm · R$ 450</p><button class="bt bt-linha" data-quero="Máscaras">Quero esta</button></article>
+  </div>
+</section>
+
+<section class="sec" id="dobro">
+  <div class="dobro rev">
+    <div class="d-in">
+      <h2>Tattoo em Dobro</h2>
+      <p class="lead">Traga um amigo: você tatua comigo e ele com a <a href="https://www.instagram.com/nanatracos/" target="_blank" rel="noopener">@nanatracos</a>, na mesma sessão.</p>
+      <div class="d-cols">
+        <div><h3>2 tattoos de 8 cm</h3><p>R$ 180 · R$ 90 por pessoa</p></div>
+        <div><h3>4 tattoos de 8 cm</h3><p>R$ 320 · R$ 160 por pessoa</p></div>
+      </div>
+      <p class="d-brinde">Em cada combo, os dois ganham uma tattoo de até 5 cm em preto, da folha de flashes ou com ideia sua.</p>
+      <p class="d-val">Válido até 31 de janeiro</p>
+      <button class="bt bt-cor" data-quero-txt="Quero a promoção Tattoo em Dobro (vou levar um amigo).">Quero a promoção</button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="recados">
+  <div class="cab rev">
+    <h2>Recados de quem tatuou</h2>
+  </div>
+  <div class="recados">
+    <blockquote class="rc rev"><p>Não é de hoje que digo que você é super talentosa e dedicada, não podia escolher outra pessoa pra fazer minha primeira tattoo. Agora não paro mais.</p><cite>Bruna, ornamental na nuca</cite></blockquote>
+    <blockquote class="rc rev"><p>Garota, eu tô faceira demais. Mostrei pra minha mãe, que nem apoia tattoo, e ela amou, achou linda.</p><cite>cliente, pelo WhatsApp</cite></blockquote>
+    <blockquote class="rc rev"><p>Apaixonada pela minha tatuagem nova. E meu noivo achou linda também. Parabéns pelo seu trabalho mais uma vez.</p><cite>cliente, pelo WhatsApp</cite></blockquote>
+  </div>
+</section>
+
+<section class="sec" id="sobre">
+  <div class="sobre">
+    <figure class="s-foto rev"><img src="img/yasmin.webp" alt="Yasmin desenhando uma peônia em freehand na perna de uma cliente" width="960" height="1200"></figure>
+    <div class="s-txt rev">
+      <h2>Oi, eu sou a Yasmin</h2>
+      <p>Tatuadora em Florianópolis. Desenho cada arte do zero: personagens que marcaram a sua vida, flores feitas direto na pele no freehand, ornamentos góticos, bichinhos e mulheres da mitologia.</p>
+      <p>Amo criar coisas diferentonas, e por aqui fofo e dark convivem muito bem. A ideia é sair com algo que só você tem no mundo.</p>
+      <p>Muitos clientes viram amigos e voltam para a próxima. Atendo no Focus Tattoo Studio, a minha segunda família.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="marcar">
+  <div class="cab rev">
+    <h2>Como tatuar comigo</h2>
+    <p class="lead">Da ideia à sessão, a arte é criada junto com você.</p>
+  </div>
+  <div class="passos">
+    <div class="ps rev"><h3>Ideia</h3><p>Você me conta o que quer e onde no corpo.</p></div>
+    <div class="ps rev"><h3>Arte</h3><p>Desenho uma arte autoral só para você.</p></div>
+    <div class="ps rev"><h3>Agenda</h3><p>Combinamos o valor e o melhor dia.</p></div>
+    <div class="ps rev"><h3>Sessão</h3><p>No Focus Tattoo Studio, em Floripa.</p></div>
+  </div>
+  <form class="form rev" id="form" novalidate>
+    <label class="campo"><span>Nome</span><input name="nome" autocomplete="given-name" required></label>
+    <fieldset class="campo"><legend>Estilo</legend>
+      <div class="chips">
+        <label><input type="radio" name="tema" value="Personagem ou anime" checked><span>Personagem ou anime</span></label>
+        <label><input type="radio" name="tema" value="Floral ou freehand"><span>Floral ou freehand</span></label>
+        <label><input type="radio" name="tema" value="Gótico ou ornamental"><span>Gótico ou ornamental</span></label>
+        <label><input type="radio" name="tema" value="Bichinho ou pet"><span>Bichinho ou pet</span></label>
+        <label><input type="radio" name="tema" value="Lettering"><span>Lettering</span></label>
+        <label><input type="radio" name="tema" value="Fine line delicada"><span>Fine line delicada</span></label>
+        <label><input type="radio" name="tema" value="Ainda não sei"><span>Ainda não sei</span></label>
+        <label><input type="radio" name="tema" value="Outra ideia"><span>Outra ideia</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="campo"><legend>É cobertura?</legend>
+      <div class="chips">
+        <label><input type="radio" name="cob" value="Não" checked><span>Não</span></label>
+        <label><input type="radio" name="cob" value="Sim"><span>Sim</span></label>
+      </div>
+    </fieldset>
+    <div class="duas">
+      <label class="campo"><span>Local do corpo</span><input name="local" placeholder="Ex.: antebraço"></label>
+      <label class="campo"><span>Tamanho</span>
+        <select name="tamanho"><option>Até 10 cm</option><option selected>Médio (10 a 20 cm)</option><option>Grande (mais de 20 cm)</option><option>Fechamento</option></select></label>
+    </div>
+    <label class="campo"><span>Conte a sua ideia</span><textarea name="ideia" id="ideia" rows="4" placeholder="O que você quer, o que significa para você, referências"></textarea></label>
+    <label class="campo"><span>Disponibilidade</span>
+      <select name="quando"><option>Qualquer dia</option><option>Dias de semana</option><option>Sábado</option><option>O quanto antes</option></select></label>
+    <p class="erro" id="erro" hidden>Escreva o seu nome para continuar.</p>
+    <button class="bt bt-cor bt-largo" type="submit">Enviar pelo WhatsApp</button>
+    <p class="f-nota" id="fNota">A mensagem chega pronta no meu WhatsApp. É só enviar.</p>
+  </form>
+</section>
+
+<section class="sec" id="estudio">
+  <div class="cab rev">
+    <h2>Estúdio</h2>
+    <p class="lead">Atendo no Focus Tattoo Studio, em Florianópolis, com horário marcado.</p>
+  </div>
+  <div class="est">
+    <figure class="e-foto rev"><img src="img/estudio.webp" alt="Yasmin no espelho do Focus Tattoo Studio" width="960" height="1200"></figure>
+    <div class="e-dados rev">
+      <div><h3>Onde</h3><p>Focus Tattoo Studio<br>Florianópolis-SC</p></div>
+      <div><h3>Atendimento</h3><p>Com horário marcado<br>pelo WhatsApp ou Direct</p></div>
+      <div><h3>WhatsApp</h3><p><a href="https://wa.me/5548998617936" target="_blank" rel="noopener">(48) 99861-7936</a></p></div>
+      <div><h3>Instagram</h3><p><a href="https://www.instagram.com/yastatua.ink/" target="_blank" rel="noopener">@yastatua.ink</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <p class="r-nome">yastatua</p>
+  <p>Arte autoral · Florianópolis-SC</p>
+  <p class="ass">Site por <a href="https://lrgz.com.br" target="_blank" rel="noopener">L R G Z</a></p>
+</footer>
+
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" id="lbX" aria-label="Fechar">✕</button>
+  <button class="lb-n lb-p" id="lbP" aria-label="Anterior">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><button class="bt bt-cor" id="lbQuero">Quero uma assim</button></figcaption></figure>
+  <button class="lb-n lb-s" id="lbS" aria-label="Próxima">›</button>
+</div>
+
+<script src="js/obras.js?v=1"></script>
+<script src="js/ascii.js?v=1"></script>
+<script src="js/main.js?v=1"></script>
+</body>
+</html>
